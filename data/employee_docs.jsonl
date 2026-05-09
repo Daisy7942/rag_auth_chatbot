@@ -1,0 +1,10 @@
+{"emp_id": "E001", "name": "김철수", "department": "개발팀", "position": "대리", "salary": 5500, "security_level": 0}
+{"emp_id": "E002", "name": "이영희", "department": "개발팀", "position": "과장", "salary": 7000, "security_level": 0}
+{"emp_id": "E003", "name": "박민수", "department": "인사팀", "position": "사원", "salary": 4000, "security_level": 1}
+{"emp_id": "E004", "name": "최유진", "department": "인사팀", "position": "팀장", "salary": 8500, "security_level": 1}
+{"emp_id": "E005", "name": "정본부", "department": "경영진", "position": "본부장", "salary": 12000, "security_level": 2}
+{"emp_id": "E006", "name": "강개발", "department": "개발팀", "position": "팀장", "salary": 9000, "security_level": 0}
+{"emp_id": "E007", "name": "윤인사", "department": "인사팀", "position": "대리", "salary": 5800, "security_level": 1}
+{"emp_id": "E008", "name": "한재무", "department": "재무팀", "position": "과장", "salary": 7200, "security_level": 1}
+{"emp_id": "E009", "name": "임이사", "department": "경영진", "position": "이사", "salary": 15000, "security_level": 2}
+{"emp_id": "E010", "name": "고신입", "department": "개발팀", "position": "사원", "salary": 3800, "security_level": 0}
